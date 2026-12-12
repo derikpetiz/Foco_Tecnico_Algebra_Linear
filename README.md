@@ -92,6 +92,8 @@ A base de dados é composta por informações sociodemográficas e histórico de
    cd Foco_Tecnico_Algebra_Linear
 ```
 
+```
+
 ## Limitations
 - The transformation protects the modeled features; re-identification risk must still be assessed per dataset and LGPD legal basis.
 
