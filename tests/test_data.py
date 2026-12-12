@@ -27,4 +27,4 @@ def test_numeric_columns_are_parseable_and_plausible():
         assert 0 < float(row["Age"]) < 120
         assert float(row["Salary"]) >= 0
         assert float(row["Family members"]) >= 0
-        assert float(row["Insurance benefits"]) in (0.0, 1.0)
+        assert float(row["Insurance benefits"]) >= 0  # benefit count, not a binary flag
