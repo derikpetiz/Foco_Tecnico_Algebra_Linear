@@ -24,7 +24,7 @@ def test_insurance_file_exists_and_has_expected_schema():
 def test_numeric_columns_are_parseable_and_plausible():
     _, rows = load_rows()
     for row in rows:
-        assert 0 < int(row["Age"]) < 120
+        assert 0 < float(row["Age"]) < 120
         assert float(row["Salary"]) >= 0
-        assert int(row["Family members"]) >= 0
-        assert int(row["Insurance benefits"]) in (0, 1)
+        assert float(row["Family members"]) >= 0
+        assert float(row["Insurance benefits"]) in (0.0, 1.0)
