@@ -1,5 +1,7 @@
 # 🛡️ Foco Técnico: Álgebra Linear — Proteção de Dados & Modelagem Preditiva
 
+> **Result:** LGPD-compliant data masking via linear algebra transformation: model precision preserved at 100% of the original, with identical error metrics after masking.
+
 [![Python](https://img.shields.io/badge/Python-3.10+-blue.svg)](https://www.python.org/)
 [![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-1.2+-orange.svg)](https://scikit-learn.org/)
 [![Pandas](https://img.shields.io/badge/Pandas-2.0+-150458.svg)](https://pandas.pydata.org/)
@@ -86,5 +88,11 @@ A base de dados é composta por informações sociodemográficas e histórico de
 
 1. **Clonar o repositório:**
    ```bash
-   git clone [https://github.com/derikpetiz/Foco_Tecnico_Algebra_Linear.git](https://github.com/derikpetiz/Foco_Tecnico_Algebra_Linear.git)
+   git clone https://github.com/derikpetiz/Foco_Tecnico_Algebra_Linear.git
    cd Foco_Tecnico_Algebra_Linear
+```
+
+## Limitations
+- The transformation protects the modeled features; re-identification risk must still be assessed per dataset and LGPD legal basis.
+
+
